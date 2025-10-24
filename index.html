@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Livros Digitais que Transformam</title>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; background: #f9f9f9; padding: 20px; }
+    h1 { text-align: center; }
+    .livro { background: white; padding: 15px; margin: 10px auto; max-width: 500px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    .botao { background: #0078D7; color: white; padding: 10px 15px; border: none; border-radius: 5px; cursor: pointer; }
+    #carrinho { position: fixed; top: 20px; right: 20px; background: #333; color: white; padding: 10px 15px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+
+  <div id="carrinho">🛒 Carrinho: <span id="contador">0</span></div>
+
+  <h1>📚 E-books para Mentes Livres</h1>
+
+  <div class="livro">
+    <h2>O As 48 Leis Do Poder</h2>
+    <p>Autor: Robert Green</p>
+    <p>Preço: R$ <del>34,6</del> R$17,2</p>
+    <button class="botao" onclick="adicionarAoCarrinho()">Comprar</button>
+  </div>
+
+  <div class="livro">
+    <h2>Poder E Manipulação</h2>
+    <p>Autor: Jacob Petry</p>
+    <p>Preço: R$ <del>24,90</del> R$12,9</p>
+    <button class="botao" onclick="adicionarAoCarrinho()">Comprar</button>
+  </div>
+
+  <div class="livro">
+    <h2>Manual De Persuasão Do FBI</h2>
+    <p>Autor: Jack Schafer & Marvin Karlins</p>
+    <p>Preço: R$ <del>34,90</del> R$12,9</p>
+    <button class="botao" onclick="adicionarAoCarrinho()">Comprar</button>
+  </div>
+    <div class="livro">
+    <h2>Mais Esperto Que O Diabo</h2>
+    <p>Autor: Napolion Hill</p>
+    <p>Preço: <del>R$ 34,90</del> R$12,9</p>
+    <button class="botao" onclick="adicionarAoCarrinho()">Comprar</button>
+     <div class="livro">
+    <h2>Pai rico Pai pobre</h2>
+    <p>Autor: Robert T. Kiyosaki</p>
+    <p>Preço: R <del>34,90</del> R12,9</p>
+    <button class="botao" onclick="adicionarAoCarrinho()">Comprar</button>
+  </div>
+<script>
+    let contador = 0;
+    function adicionarAoCarrinho() {
+      contador++;
+      document.getElementById('contador').textContent = contador;
+      alert("E-book adicionado ao carrinho!");
+    }
+  </script>
+
+</body>
+</html>
